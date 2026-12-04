@@ -186,7 +186,6 @@ cloudflaremirrors.com
 cm.cf.090902.xyz
 cm.edu.kg
 cmcc.090227.xyz
-cmcc.877774.xyz
 cmcc.hw.090227.xyz
 cmcc.vvvv.ee
 cn.vuejs.org
@@ -328,6 +327,7 @@ jp.cf.3666888.xyz
 jquery.com
 js.org
 kali.download
+kalin.eu.org
 kaspa.stream
 keji.cf.3666888.xyz
 kernelsu.com
@@ -385,6 +385,7 @@ npmjs.com
 obsidian.md
 ooo.0o0.ooo
 op.chinwa.eu.cc
+open-ds-cloudflare.1906.cc.cd
 openai.com
 opencode.ai
 ovpnspider.com

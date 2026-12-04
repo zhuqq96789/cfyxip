@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ top200 | 数据更新时间：12-03 17:08
+ai7777777.zhuqq.qzz.io:443#▼ top200 | 数据更新时间：12-05 00:56
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -187,7 +187,6 @@ cloudflaremirrors.com:443#cloudflaremirrors.com
 cm.cf.090902.xyz:443#cm.cf.090902.xyz
 cm.edu.kg:443#cm.edu.kg
 cmcc.090227.xyz:443#cmcc.090227.xyz
-cmcc.877774.xyz:443#cmcc.877774.xyz
 cmcc.hw.090227.xyz:443#cmcc.hw.090227.xyz
 cmcc.vvvv.ee:443#cmcc.vvvv.ee
 cn.vuejs.org:443#cn.vuejs.org
@@ -199,4 +198,5 @@ coke.cf.3666888.xyz:443#coke.cf.3666888.xyz
 comet57.cf.090227.xyz:443#comet57.cf.090227.xyz
 companion.home-assistant.io:443#companion.home-assistant.io
 constitution.congress.gov:443#constitution.congress.gov
+coreweave.com:443#coreweave.com
 ct.1.zhuqq.qzz.io:443#▲ 优选域名 | VPS789 7*24监测

@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-03 17:08
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-05 00:56
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -187,7 +187,6 @@ cloudflaremirrors.com:443#cloudflaremirrors.com
 cm.cf.090902.xyz:443#cm.cf.090902.xyz
 cm.edu.kg:443#cm.edu.kg
 cmcc.090227.xyz:443#cmcc.090227.xyz
-cmcc.877774.xyz:443#cmcc.877774.xyz
 cmcc.hw.090227.xyz:443#cmcc.hw.090227.xyz
 cmcc.vvvv.ee:443#cmcc.vvvv.ee
 cn.vuejs.org:443#cn.vuejs.org
@@ -329,6 +328,7 @@ jp.cf.3666888.xyz:443#jp.cf.3666888.xyz
 jquery.com:443#jquery.com
 js.org:443#js.org
 kali.download:443#kali.download
+kalin.eu.org:443#kalin.eu.org
 kaspa.stream:443#kaspa.stream
 keji.cf.3666888.xyz:443#keji.cf.3666888.xyz
 kernelsu.com:443#kernelsu.com
@@ -386,6 +386,7 @@ npmjs.com:443#npmjs.com
 obsidian.md:443#obsidian.md
 ooo.0o0.ooo:443#ooo.0o0.ooo
 op.chinwa.eu.cc:443#op.chinwa.eu.cc
+open-ds-cloudflare.1906.cc.cd:443#open-ds-cloudflare.1906.cc.cd
 openai.com:443#openai.com
 opencode.ai:443#opencode.ai
 ovpnspider.com:443#ovpnspider.com
