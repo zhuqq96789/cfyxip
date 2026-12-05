@@ -135,6 +135,7 @@ cf.neko.cloudd.eu.org
 cf.neko.cloudflaree.eu.org
 cf.nyanya.moe
 cf.qq.ms
+cf.reins.cyou
 cf.te.lezi.chat
 cf.v8.longsays.com
 cf.vvhan.com
