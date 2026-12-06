@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-06 01:07
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-07 01:02
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -23,6 +23,7 @@ ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-06 01:07
 8.cf.3666888.xyz:443#8.cf.3666888.xyz
 9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa:443#9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa
 9.cf.3666888.xyz:443#9.cf.3666888.xyz
+9178.hup.cc.cd:443#9178.hup.cc.cd
 99.co:443#99.co
 9mod.com:443#9mod.com
 ChinaTelecom.youxuan.zmxf.cc.cd:443#ChinaTelecom.youxuan.zmxf.cc.cd
@@ -136,7 +137,6 @@ cf.neko.cloudd.eu.org:443#cf.neko.cloudd.eu.org
 cf.neko.cloudflaree.eu.org:443#cf.neko.cloudflaree.eu.org
 cf.nyanya.moe:443#cf.nyanya.moe
 cf.qq.ms:443#cf.qq.ms
-cf.reins.cyou:443#cf.reins.cyou
 cf.te.lezi.chat:443#cf.te.lezi.chat
 cf.v8.longsays.com:443#cf.v8.longsays.com
 cf.vvhan.com:443#cf.vvhan.com
@@ -158,6 +158,7 @@ cfip.1323123.xyz:443#cfip.1323123.xyz
 cfplus.255520.xyz:443#cfplus.255520.xyz
 cfsaas.080112.xyz:443#cfsaas.080112.xyz
 cfvip.cf.3666888.xyz:443#cfvip.cf.3666888.xyz
+cfyx.6661023.xyz:443#cfyx.6661023.xyz
 cfyx.aliyun.20237737.xyz:443#cfyx.aliyun.20237737.xyz
 cfyx.dnspod.20237737.xyz:443#cfyx.dnspod.20237737.xyz
 cfyx.hwc.qsesvick.top:443#cfyx.hwc.qsesvick.top
@@ -188,6 +189,7 @@ cloudflaremirrors.com:443#cloudflaremirrors.com
 cm.cf.090902.xyz:443#cm.cf.090902.xyz
 cm.edu.kg:443#cm.edu.kg
 cmcc.090227.xyz:443#cmcc.090227.xyz
+cmcc.cf.107211.xyz:443#cmcc.cf.107211.xyz
 cmcc.hw.090227.xyz:443#cmcc.hw.090227.xyz
 cmcc.vvvv.ee:443#cmcc.vvvv.ee
 cn.vuejs.org:443#cn.vuejs.org

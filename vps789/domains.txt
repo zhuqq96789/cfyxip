@@ -22,6 +22,7 @@
 8.cf.3666888.xyz
 9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa
 9.cf.3666888.xyz
+9178.hup.cc.cd
 99.co
 9mod.com
 ChinaTelecom.youxuan.zmxf.cc.cd
@@ -135,7 +136,6 @@ cf.neko.cloudd.eu.org
 cf.neko.cloudflaree.eu.org
 cf.nyanya.moe
 cf.qq.ms
-cf.reins.cyou
 cf.te.lezi.chat
 cf.v8.longsays.com
 cf.vvhan.com
@@ -157,6 +157,7 @@ cfip.1323123.xyz
 cfplus.255520.xyz
 cfsaas.080112.xyz
 cfvip.cf.3666888.xyz
+cfyx.6661023.xyz
 cfyx.aliyun.20237737.xyz
 cfyx.dnspod.20237737.xyz
 cfyx.hwc.qsesvick.top
@@ -187,6 +188,7 @@ cloudflaremirrors.com
 cm.cf.090902.xyz
 cm.edu.kg
 cmcc.090227.xyz
+cmcc.cf.107211.xyz
 cmcc.hw.090227.xyz
 cmcc.vvvv.ee
 cn.vuejs.org

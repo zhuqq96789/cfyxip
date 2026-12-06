@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ top50 | 数据更新时间：12-06 01:07
+ai7777777.zhuqq.qzz.io:443#▼ top50 | 数据更新时间：12-07 01:02
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -23,6 +23,7 @@ ai7777777.zhuqq.qzz.io:443#▼ top50 | 数据更新时间：12-06 01:07
 8.cf.3666888.xyz:443#8.cf.3666888.xyz
 9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa:443#9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa
 9.cf.3666888.xyz:443#9.cf.3666888.xyz
+9178.hup.cc.cd:443#9178.hup.cc.cd
 99.co:443#99.co
 9mod.com:443#9mod.com
 ChinaTelecom.youxuan.zmxf.cc.cd:443#ChinaTelecom.youxuan.zmxf.cc.cd
@@ -48,5 +49,4 @@ api.gzcrtw.com:443#api.gzcrtw.com
 api.producthunt.com:443#api.producthunt.com
 api.uniapi.io:443#api.uniapi.io
 api2-ide.imgnxa.com:443#api2-ide.imgnxa.com
-app.rebase.tv:443#app.rebase.tv
 ct.1.zhuqq.qzz.io:443#▲ 优选域名 | VPS789 7*24监测
