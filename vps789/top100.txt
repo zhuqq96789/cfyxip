@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ top100 | 数据更新时间：12-07 01:02
+ai7777777.zhuqq.qzz.io:443#▼ top100 | 数据更新时间：12-09 04:20
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -23,7 +23,6 @@ ai7777777.zhuqq.qzz.io:443#▼ top100 | 数据更新时间：12-07 01:02
 8.cf.3666888.xyz:443#8.cf.3666888.xyz
 9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa:443#9.c.2.0.9.1.0.0.0.7.4.0.1.0.0.2.ip6.arpa
 9.cf.3666888.xyz:443#9.cf.3666888.xyz
-9178.hup.cc.cd:443#9178.hup.cc.cd
 99.co:443#99.co
 9mod.com:443#9mod.com
 ChinaTelecom.youxuan.zmxf.cc.cd:443#ChinaTelecom.youxuan.zmxf.cc.cd
@@ -99,4 +98,5 @@ cdnjs.com:443#cdnjs.com
 cdnjs.loli.net:443#cdnjs.loli.net
 cdnjs.rsb.net:443#cdnjs.rsb.net
 cdns.doon.eu.org:443#cdns.doon.eu.org
+centerofthewest.org:443#centerofthewest.org
 ct.1.zhuqq.qzz.io:443#▲ 优选域名 | VPS789 7*24监测
