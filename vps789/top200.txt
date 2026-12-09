@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ top200 | 数据更新时间：12-09 04:20
+ai7777777.zhuqq.qzz.io:443#▼ top200 | 数据更新时间：12-10 07:24
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -55,6 +55,7 @@ assets.bizclikmedia.net:443#assets.bizclikmedia.net
 auto.dolby.dpdns.org:443#auto.dolby.dpdns.org
 autz.org:443#autz.org
 avido.cf.3666888.xyz:443#avido.cf.3666888.xyz
+azul.com:443#azul.com
 baota.us.kg:443#baota.us.kg
 bbs.alipansou.com:443#bbs.alipansou.com
 best.hzample.kdns.fr:443#best.hzample.kdns.fr
@@ -198,5 +199,4 @@ codewars.com:443#codewars.com
 codexradar.com:443#codexradar.com
 coke.cf.3666888.xyz:443#coke.cf.3666888.xyz
 comet57.cf.090227.xyz:443#comet57.cf.090227.xyz
-companion.home-assistant.io:443#companion.home-assistant.io
 ct.1.zhuqq.qzz.io:443#▲ 优选域名 | VPS789 7*24监测

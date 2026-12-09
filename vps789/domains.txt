@@ -54,6 +54,7 @@ assets.bizclikmedia.net
 auto.dolby.dpdns.org
 autz.org
 avido.cf.3666888.xyz
+azul.com
 baota.us.kg
 bbs.alipansou.com
 best.hzample.kdns.fr
@@ -272,6 +273,7 @@ gh-proxy.com
 gitlab.com
 glitterx.cloud
 go1.dematic.com
+gomami.io
 grass.io
 greim.no
 griditapp.com
@@ -511,6 +513,7 @@ www.akasantech.com
 www.aneko.ink
 www.apnic.net
 www.applevis.com
+www.azul.com
 www.bangbenjiaju.com
 www.bis.gov
 www.blibli.com

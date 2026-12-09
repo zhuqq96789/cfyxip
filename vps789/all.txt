@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-09 04:20
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-10 07:24
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -55,6 +55,7 @@ assets.bizclikmedia.net:443#assets.bizclikmedia.net
 auto.dolby.dpdns.org:443#auto.dolby.dpdns.org
 autz.org:443#autz.org
 avido.cf.3666888.xyz:443#avido.cf.3666888.xyz
+azul.com:443#azul.com
 baota.us.kg:443#baota.us.kg
 bbs.alipansou.com:443#bbs.alipansou.com
 best.hzample.kdns.fr:443#best.hzample.kdns.fr
@@ -273,6 +274,7 @@ gh-proxy.com:443#gh-proxy.com
 gitlab.com:443#gitlab.com
 glitterx.cloud:443#glitterx.cloud
 go1.dematic.com:443#go1.dematic.com
+gomami.io:443#gomami.io
 grass.io:443#grass.io
 greim.no:443#greim.no
 griditapp.com:443#griditapp.com
@@ -512,6 +514,7 @@ www.akasantech.com:443#www.akasantech.com
 www.aneko.ink:443#www.aneko.ink
 www.apnic.net:443#www.apnic.net
 www.applevis.com:443#www.applevis.com
+www.azul.com:443#www.azul.com
 www.bangbenjiaju.com:443#www.bangbenjiaju.com
 www.bis.gov:443#www.bis.gov
 www.blibli.com:443#www.blibli.com
