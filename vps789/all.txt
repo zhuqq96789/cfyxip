@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-11 09:29
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-12 09:27
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -635,7 +635,6 @@ youxuan.cf.090227.xyz:443#youxuan.cf.090227.xyz
 youxuan.cf.123456.xyz:443#youxuan.cf.123456.xyz
 youxuan.cf.3666888.xyz:443#youxuan.cf.3666888.xyz
 youxuan.cf.636949.xyz:443#youxuan.cf.636949.xyz
-yx.ars.cc.cd:443#yx.ars.cc.cd
 yx.cf.090227.xyz:443#yx.cf.090227.xyz
 yx.oracle-img.eu.org:443#yx.oracle-img.eu.org
 yxip.cdn.sjzhk.top:443#yxip.cdn.sjzhk.top
