@@ -363,6 +363,7 @@ mail.zrf.me
 merlin.ns.cloudflare.com
 mfa.gov.ua
 midjourney.com
+modrinth.com
 moegirl.icu
 mogas.com
 mokeedev.com
@@ -510,14 +511,12 @@ www.5h.com
 www.6i5.com
 www.acces-maroc.ma
 www.akasantech.com
-www.aneko.ink
 www.apnic.net
 www.applevis.com
 www.azul.com
 www.bangbenjiaju.com
 www.bis.gov
 www.blibli.com
-www.booki.top
 www.botafogo.com.br
 www.broadcom.com
 www.canadatype.com
