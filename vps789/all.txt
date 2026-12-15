@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-13 07:59
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-15 12:59
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -121,6 +121,7 @@ cf.877774.xyz:443#cf.877774.xyz
 cf.92555.xyz:443#cf.92555.xyz
 cf.996616.xyz:443#cf.996616.xyz
 cf.998866.top:443#cf.998866.top
+cf.Columbia.ccwu.cc:443#cf.Columbia.ccwu.cc
 cf.blog.646474.xyz:443#cf.blog.646474.xyz
 cf.blogluo.eu.org:443#cf.blogluo.eu.org
 cf.cf.3666888.xyz:443#cf.cf.3666888.xyz
@@ -518,6 +519,7 @@ www.azul.com:443#www.azul.com
 www.bangbenjiaju.com:443#www.bangbenjiaju.com
 www.bis.gov:443#www.bis.gov
 www.blibli.com:443#www.blibli.com
+www.booki.top:443#www.booki.top
 www.botafogo.com.br:443#www.botafogo.com.br
 www.broadcom.com:443#www.broadcom.com
 www.canadatype.com:443#www.canadatype.com
