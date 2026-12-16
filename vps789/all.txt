@@ -1,4 +1,4 @@
-ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-15 12:59
+ai7777777.zhuqq.qzz.io:443#▼ all | 数据更新时间：12-16 11:41
 01-qq.com:443#01-qq.com
 1.cf.3666888.xyz:443#1.cf.3666888.xyz
 1.cf.636949.xyz:443#1.cf.636949.xyz
@@ -471,7 +471,6 @@ test.509666.xyz:443#test.509666.xyz
 test.cloudflare.182682.xyz:443#test.cloudflare.182682.xyz
 test2.509666.xyz:443#test2.509666.xyz
 thebeat.gehealthcare.com:443#thebeat.gehealthcare.com
-themeisle.com:443#themeisle.com
 time.is:443#time.is
 tinyurl.com:443#tinyurl.com
 top-fast.cf.3666888.xyz:443#top-fast.cf.3666888.xyz
